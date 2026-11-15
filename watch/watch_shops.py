@@ -10,7 +10,7 @@ from datetime import datetime, timezone, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__))
 SNAP = os.path.join(HERE, 'snapshots')
 os.makedirs(SNAP, exist_ok=True)
-UA = {'User-Agent': 'Mozilla/5.0 (zukan-watch; contact: hide124@gmail.com)'}
+UA = {'User-Agent': 'Mozilla/5.0 (zukan-watch)'}
 JST = timezone(timedelta(hours=9))
 NOW = datetime.now(JST).strftime('%Y-%m-%d %H:%M JST')
 
