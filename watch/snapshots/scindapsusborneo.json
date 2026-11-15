@@ -1,6 +1,6 @@
 {
- "count": 546,
- "fetched_at": "2026-11-07 07:48 JST",
+ "count": 543,
+ "fetched_at": "2026-11-15 19:28 JST",
  "items": {
   "best-selected": {
    "available": false,
@@ -747,11 +747,6 @@
    "published": "2025-10-01",
    "title": "Scindapsus Exotica Solaris - Best Selected"
   },
-  "scindapsus-exotica-swarna-bhumi": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Exotica Swarnabhumi"
-  },
   "scindapsus-exotica-tembaga": {
    "available": true,
    "published": "2024-12-10",
@@ -973,7 +968,7 @@
    "title": "Scindapsus Hederaceus Gog - Best Selected"
   },
   "scindapsus-hederaceus-narrow-aurea-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-04",
    "title": "Scindapsus Hederaceus narrow aurea - Best Selected"
   },
@@ -1001,11 +996,6 @@
    "available": true,
    "published": "2024-12-10",
    "title": "Scindapsus Jade Satin Mint Marble"
-  },
-  "scindapsus-jade-satin-unicorn": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Jade Satin Unicorn"
   },
   "scindapsus-jigsaw-dark-form-polkadot": {
    "available": true,
@@ -2576,11 +2566,6 @@
    "available": false,
    "published": "2026-06-25",
    "title": "Scindapsus Trubii Albo Round - Best Selected"
-  },
-  "scindapsus-unicorn": {
-   "available": true,
-   "published": "2025-06-25",
-   "title": "Scindapsus Unicorn"
   },
   "scindapsus-venom": {
    "available": true,
