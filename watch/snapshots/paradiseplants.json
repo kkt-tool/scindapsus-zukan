@@ -1,6 +1,6 @@
 {
- "count": 232,
- "fetched_at": "2026-11-15 19:28 JST",
+ "count": 239,
+ "fetched_at": "2026-11-21 07:49 JST",
  "items": {
   "scindapsus-amber": {
    "title": "scindapsus amber"
@@ -56,6 +56,9 @@
   "scindapsus-black-dragon-mint": {
    "title": "scindapsus black dragon mint"
   },
+  "scindapsus-black-fantasy": {
+   "title": "scindapsus black fantasy"
+  },
   "scindapsus-black-glossy-noid": {
    "title": "scindapsus black glossy noid"
   },
@@ -73,6 +76,9 @@
   },
   "scindapsus-blantara": {
    "title": "scindapsus blantara"
+  },
+  "scindapsus-blantara-1": {
+   "title": "scindapsus blantara 1"
   },
   "scindapsus-blue-albo": {
    "title": "scindapsus blue albo"
@@ -320,6 +326,9 @@
   "scindapsus-junjung-buih": {
    "title": "scindapsus junjung buih"
   },
+  "scindapsus-junjung-buih-1": {
+   "title": "scindapsus junjung buih 1"
+  },
   "scindapsus-kalimantaru": {
    "title": "scindapsus kalimantaru"
   },
@@ -512,6 +521,9 @@
   "scindapsus-salak-var": {
    "title": "scindapsus salak var"
   },
+  "scindapsus-sanghiyang": {
+   "title": "scindapsus sanghiyang"
+  },
   "scindapsus-sembada": {
    "title": "scindapsus sembada"
   },
@@ -565,6 +577,12 @@
   },
   "scindapsus-silver-knight-mint": {
    "title": "scindapsus silver knight mint"
+  },
+  "scindapsus-silver-knight-radja": {
+   "title": "scindapsus silver knight radja"
+  },
+  "scindapsus-silver-knight-radja-1": {
+   "title": "scindapsus silver knight radja 1"
   },
   "scindapsus-silver-knight-var-marble": {
    "title": "scindapsus silver knight var marble"
@@ -637,6 +655,9 @@
   },
   "scindapsus-sundawa": {
    "title": "scindapsus sundawa"
+  },
+  "scindapsus-superstar": {
+   "title": "scindapsus superstar"
   },
   "scindapsus-tembaga": {
    "title": "scindapsus tembaga"
