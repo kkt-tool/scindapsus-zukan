@@ -1,6 +1,6 @@
 {
- "count": 543,
- "fetched_at": "2026-11-28 07:49 JST",
+ "count": 583,
+ "fetched_at": "2026-12-05 07:49 JST",
  "items": {
   "best-selected": {
    "available": false,
@@ -48,7 +48,7 @@
    "title": "Scindapsus Agryrareus Aurea - Best Selected"
   },
   "scindapsus-agryrareus-aurea-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Agryrareus Aurea - Best Selected"
   },
@@ -87,10 +87,20 @@
    "published": "2025-09-12",
    "title": "Scindapsus Agryrareus Tricolor Gog Mint Marble - Best Selected"
   },
+  "scindapsus-agryrarius-aurea-tricolor-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Agryrarius aurea tricolor - Best Selected"
+  },
   "scindapsus-agryrarius-fantasy": {
    "available": true,
    "published": "2024-12-10",
    "title": "Scindapsus Argyraeus Fantasy"
+  },
+  "scindapsus-agryrarius-gog-tricolor-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Agryrarius gog tricolor - Best Selected"
   },
   "scindapsus-agryrarius-tricolor": {
    "available": true,
@@ -148,7 +158,7 @@
    "title": "Scindapsus andalas - Best Selected"
   },
   "scindapsus-andalas-best-selected-2": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Andalas - Best Selected"
   },
@@ -177,6 +187,11 @@
    "published": "2026-02-04",
    "title": "Scindapsus Army Polkadot - Best Selected"
   },
+  "scindapsus-atlantic-forst-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Atlantic Forst - Best Selected"
+  },
   "scindapsus-aurion": {
    "available": true,
    "published": "2025-07-23",
@@ -198,9 +213,14 @@
    "title": "Scindapsus Bahorok"
   },
   "scindapsus-bahorok-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-04",
    "title": "Scindapsus Bahorok - Best Selected"
+  },
+  "scindapsus-bahorok-mutation-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Bahorok mutation - Best Selected"
   },
   "scindapsus-bakudapati": {
    "available": true,
@@ -210,6 +230,11 @@
   "scindapsus-bakudapati-best-selected": {
    "available": false,
    "published": "2025-12-17",
+   "title": "Scindapsus Bakudapati - Best Selected"
+  },
+  "scindapsus-bakudapati-best-selected-1": {
+   "available": true,
+   "published": "2026-12-02",
    "title": "Scindapsus Bakudapati - Best Selected"
   },
   "scindapsus-bakudapati-choice-2-best-selected": {
@@ -237,6 +262,11 @@
    "published": "2026-06-25",
    "title": "Scindapsus Black Dragon - Best Selected"
   },
+  "scindapsus-black-dragon-polkadot-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Black dragon polkadot - Best Selected"
+  },
   "scindapsus-black-mamba": {
    "available": true,
    "published": "2024-12-27",
@@ -246,6 +276,11 @@
    "available": false,
    "published": "2026-05-12",
    "title": "Scindapsus Black Permata - Best Selected"
+  },
+  "scindapsus-black-satin-narrow-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Black satin narrow - Best Selected"
   },
   "scindapsus-black-satin-variegata": {
    "available": true,
@@ -277,6 +312,11 @@
    "published": "2024-12-10",
    "title": "Scindapsus Blue Albo Salaca"
   },
+  "scindapsus-blue-excotica-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Blue Excotica - Best Selected"
+  },
   "scindapsus-blue-sapphire": {
    "available": false,
    "published": "2024-12-10",
@@ -293,7 +333,7 @@
    "title": "Scindapsus Blurik"
   },
   "scindapsus-blurik-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Blurik  - Best Selected"
   },
@@ -312,6 +352,11 @@
    "published": "2026-09-17",
    "title": "Scindapsus Bunaken - Best Selected"
   },
+  "scindapsus-bunaken-best-selected-2": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Bunaken - Best Selected"
+  },
   "scindapsus-bunaken-halfmoon-best-selected": {
    "available": false,
    "published": "2026-05-14",
@@ -326,6 +371,11 @@
    "available": false,
    "published": "2026-02-04",
    "title": "Scindapsus Cakrabuana - Best Selected"
+  },
+  "scindapsus-cantika-marble-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Cantika marble - Best Selected"
   },
   "scindapsus-coreaceus": {
    "available": true,
@@ -388,7 +438,7 @@
    "title": "Scindapsus Dark Cloud - Best Selected"
   },
   "scindapsus-dark-cloud-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Dark Cloud - Best Selected"
   },
@@ -436,6 +486,11 @@
    "available": false,
    "published": "2025-11-09",
    "title": "Scindapsus Dark Tricolor - Best Selected"
+  },
+  "scindapsus-dorayaki-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Dorayaki - Best Selected"
   },
   "scindapsus-dragon-scale-best-selected": {
    "available": false,
@@ -498,7 +553,7 @@
    "title": "Scindapsus Emerald Mist - Best Selected"
   },
   "scindapsus-emerald-mist-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Emerald Mist  - Best Selected"
   },
@@ -507,10 +562,20 @@
    "published": "2025-08-19",
    "title": "Scindapsus Acyntia - Best Selected"
   },
+  "scindapsus-excotica-aurea-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Excotica aurea - Best Selected"
+  },
   "scindapsus-excotica-gog-best-selected": {
    "available": false,
    "published": "2026-05-05",
    "title": "Scindapsus Excotica GOG - Best Selected"
+  },
+  "scindapsus-excotica-gog-best-selected-1": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Excotica gog - Best Selected"
   },
   "scindapsus-excotica-gog-no-id-best-selected": {
    "available": false,
@@ -536,6 +601,11 @@
    "available": false,
    "published": "2026-06-25",
    "title": "Scindapsus Excotica Mint Sp Banyumas - Best Selected"
+  },
+  "scindapsus-excotica-no-id-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Excotica no id - Best Selected"
   },
   "scindapsus-excotica-no-id-best-selected-choice-1-copy": {
    "available": false,
@@ -823,7 +893,7 @@
    "title": "Scindapsus Foresta mint - Best Selected"
   },
   "scindapsus-foresta-tricolor-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Foresta Tricolor - Best Selected"
   },
@@ -863,12 +933,12 @@
    "title": "Scindapsus Geulis - Best Selected"
   },
   "scindapsus-geulis-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-09-17",
    "title": "Scindapsus Zeon - Best Selected"
   },
   "scindapsus-geulis-best-selected-2": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus geulis  - Best Selected"
   },
@@ -1008,14 +1078,24 @@
    "title": "Scindapsus Jung Jung Buih - Best Selected"
   },
   "scindapsus-jung-jung-buih-halfmoon-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus jung jung buih halfmoon - Best Selected"
+  },
+  "scindapsus-jung-jung-buih-halfmoon-best-selected-1": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Jung jung buih halfmoon - Best Selected"
   },
   "scindapsus-jung-jung-buih-marble": {
    "available": true,
    "published": "2025-08-17",
    "title": "Scindapsus Jung Jung Buih Marble"
+  },
+  "scindapsus-jung-jung-buih-new-form-silver-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Jung jung buih (new form silver) - Best Selected"
   },
   "scindapsus-jung-jung-buih-var-best-selected": {
    "available": false,
@@ -1082,8 +1162,13 @@
    "published": "2026-05-05",
    "title": "Scindapsus Leopard - Best Selected"
   },
-  "scindapsus-longispitatus-aurea-best-selected": {
+  "scindapsus-longipitatus-mint-best-selected": {
    "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Longipitatus mint - Best Selected"
+  },
+  "scindapsus-longispitatus-aurea-best-selected": {
+   "available": false,
    "published": "2026-11-04",
    "title": "Scindapsus Longispitatus aurea - Best Selected"
   },
@@ -1118,7 +1203,7 @@
    "title": "Scindapsus Macaro"
   },
   "scindapsus-macaro-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Macaro  - Best Selected"
   },
@@ -1173,7 +1258,7 @@
    "title": "Scindapsus Mariposa albo"
   },
   "scindapsus-mariposa-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Mariposa - Best Selected"
   },
@@ -1213,7 +1298,7 @@
    "title": "Scindapsus Miracle - Best Selected"
   },
   "scindapsus-miranda-best-selected-copy": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Miranda - Best Selected"
   },
@@ -1258,7 +1343,7 @@
    "title": "Scindapsus Nebula - Best Selected"
   },
   "scindapsus-nebula-best-selected-2": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Nebula - Best Selected"
   },
@@ -1268,7 +1353,7 @@
    "title": "Scindapsus new sp"
   },
   "scindapsus-nirmala-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus nirmala - Best Selected"
   },
@@ -1278,7 +1363,7 @@
    "title": "Scindapsus Nirmala Mutation - Best Selected"
   },
   "scindapsus-nirmala-mutation-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Nirmala Mutation  - Best Selected"
   },
@@ -1403,7 +1488,7 @@
    "title": "Scindapsus Parahiyangan - Best Selected"
   },
   "scindapsus-parahiyangan-albo-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Parahiyangan Albo - Best Selected"
   },
@@ -1411,6 +1496,11 @@
    "available": true,
    "published": "2025-04-08",
    "title": "Scindapsus Parahiyangan Aurea"
+  },
+  "scindapsus-parahiyangan-golden-mint-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Parahiyangan golden mint - Best Selected"
   },
   "scindapsus-parahiyangan-tricolor-best-selected": {
    "available": false,
@@ -1428,7 +1518,7 @@
    "title": "Scindapsus Parahiyangan Tricolor Green On Green - Best Selected"
   },
   "scindapsus-peacock-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Peacock - Best Selected"
   },
@@ -1512,10 +1602,25 @@
    "published": "2025-01-10",
    "title": "Scindapsus Prabu"
   },
+  "scindapsus-prabu-albo-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Prabu albo - Best Selected"
+  },
   "scindapsus-prabu-best-selected": {
    "available": false,
    "published": "2025-05-07",
    "title": "Scindapsus Prabu - Best Selected"
+  },
+  "scindapsus-prabu-gog-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Prabu gog - Best Selected"
+  },
+  "scindapsus-prabu-selected-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Prabu selected - Best Selected"
   },
   "scindapsus-prabu-tricolor-best-selected": {
    "available": false,
@@ -1573,7 +1678,7 @@
    "title": "Scindapsus rajatapura - Best Selected"
   },
   "scindapsus-rajatapura-best-selected-4": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus rajatapura - Best Selected"
   },
@@ -1645,6 +1750,11 @@
   "scindapsus-rubicon-best-selected-1": {
    "available": false,
    "published": "2026-06-29",
+   "title": "Scindapsus Rubicon - Best Selected"
+  },
+  "scindapsus-rubicon-best-selected-2": {
+   "available": true,
+   "published": "2026-12-02",
    "title": "Scindapsus Rubicon - Best Selected"
   },
   "scindapsus-rubicon-gog-best-selected": {
@@ -1742,6 +1852,16 @@
    "published": "2026-09-17",
    "title": "Scindapsus Senopati - Best Selected"
   },
+  "scindapsus-senopati-best-selected-6": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Senopati - Best Selected"
+  },
+  "scindapsus-senopati-best-selected-7": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Senopati - Best Selected"
+  },
   "scindapsus-sentarum-best-selected": {
    "available": false,
    "published": "2025-12-17",
@@ -1750,6 +1870,11 @@
   "scindapsus-sentarum-best-selected-1": {
    "available": false,
    "published": "2026-05-05",
+   "title": "Scindapsus Sentarum - Best Selected"
+  },
+  "scindapsus-sentarum-best-selected-2": {
+   "available": true,
+   "published": "2026-12-02",
    "title": "Scindapsus Sentarum - Best Selected"
   },
   "scindapsus-sentarum-choice-1-best-selected": {
@@ -1808,7 +1933,7 @@
    "title": "Scindapsus Siak Albo - Best Selected"
   },
   "scindapsus-siak-albo-best-selected-5": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Siak Albo - Best Selected"
   },
@@ -1828,7 +1953,7 @@
    "title": "Scindapsus Siak albo mint"
   },
   "scindapsus-siak-albo-mint-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus siak albo mint - Best Selected"
   },
@@ -1877,6 +2002,11 @@
    "published": "2024-12-27",
    "title": "Scindapsus Silver Dark Form"
   },
+  "scindapsus-silver-dark-form-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Silver dark form - Best Selected"
+  },
   "scindapsus-silver-dark-from-best-selected": {
    "available": false,
    "published": "2026-02-03",
@@ -1908,7 +2038,7 @@
    "title": "Scindapsus Silver Haze"
   },
   "scindapsus-silver-haze-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus silver haze - Best Selected"
   },
@@ -2057,6 +2187,11 @@
    "published": "2026-09-17",
    "title": "Scindapsus silver swann - Best Selected"
   },
+  "scindapsus-silver-tato-var-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Silver tato var - Best Selected"
+  },
   "scindapsus-silver-tiger": {
    "available": true,
    "published": "2025-07-23",
@@ -2071,6 +2206,11 @@
    "available": false,
    "published": "2026-02-04",
    "title": "Scindapsus Silver Turtle - Best Selected"
+  },
+  "scindapsus-silver-turtle-narrow-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Silver turtle narrow - Best Selected"
   },
   "scindapsus-silvery-anne": {
    "available": true,
@@ -2103,7 +2243,7 @@
    "title": "Scindapsus Simbara - Best Selected"
   },
   "scindapsus-simbara-best-selected-4": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Simbara - Best Selected"
   },
@@ -2123,7 +2263,7 @@
    "title": "Scindapsus Snake Scale Tricolor - Best Selected"
   },
   "scindapsus-snow-flake-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Snow Flake - Best Selected"
   },
@@ -2417,6 +2557,11 @@
    "published": "2025-07-23",
    "title": "Scindapsus Treubii Super White"
   },
+  "scindapsus-treubii-white-mint-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Treubii white mint - Best Selected"
+  },
   "scindapsus-tricollor-choice-real-pics": {
    "available": false,
    "published": "2025-02-11",
@@ -2473,7 +2618,7 @@
    "title": "Scindapsus  tricolor dark form - Best Selected"
   },
   "scindapsus-tricolor-dark-form-best-selected-3": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus  Tricolor Dark Form - Best Selected"
   },
@@ -2517,6 +2662,11 @@
    "published": "2026-09-17",
    "title": "Scindapsus tricolor dark manalak - Best Selected"
   },
+  "scindapsus-tricolor-purnama-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus tricolor Purnama - Best Selected"
+  },
   "scindapsus-tricolor-silver-dark-form-best-selected": {
    "available": false,
    "published": "2026-02-04",
@@ -2547,6 +2697,16 @@
    "published": "2026-11-03",
    "title": "Scindapsus Trinity - Best Selected"
   },
+  "scindapsus-trinity-best-selected-2": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trinity - Best Selected"
+  },
+  "scindapsus-trinity-best-selected-3": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trinity - Best Selected"
+  },
   "scindapsus-trubi-albo-round-best-selected": {
    "available": false,
    "published": "2026-06-20",
@@ -2566,6 +2726,41 @@
    "available": false,
    "published": "2026-06-25",
    "title": "Scindapsus Trubii Albo Round - Best Selected"
+  },
+  "scindapsus-trubii-black-galaxy-mutation-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trubii black galaxy mutation - Best Selected"
+  },
+  "scindapsus-trubii-black-halfmoon-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trubii black halfmoon - Best Selected"
+  },
+  "scindapsus-trubii-black-mint-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trubii black mint - Best Selected"
+  },
+  "scindapsus-trubii-black-mint-best-selected-1": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trubii black mint  - Best Selected"
+  },
+  "scindapsus-trubii-rubicon-tricolor-rare-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Trubii rubicon tricolor (rare) - Best Selected"
+  },
+  "scindapsus-truebii-marble-narrow-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Truebii marble narrow - Best Selected"
+  },
+  "scindapsus-unicorn-tricolor-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus Unicorn tricolor - Best Selected"
   },
   "scindapsus-venom": {
    "available": true,
@@ -2632,6 +2827,11 @@
    "published": "2026-09-17",
    "title": "Scindapsus White hologram - Best Selected"
   },
+  "scindapsus-white-lava-mint-best-selected": {
+   "available": true,
+   "published": "2026-12-02",
+   "title": "Scindapsus White lava mint - Best Selected"
+  },
   "scindapsus-white-monster": {
    "available": true,
    "published": "2024-12-10",
@@ -2658,7 +2858,7 @@
    "title": "Scindapsus White Spider - Best Selected"
   },
   "scindapsus-white-spider-best-selected-1": {
-   "available": true,
+   "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus white spider - Best Selected"
   },
