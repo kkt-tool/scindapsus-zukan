@@ -1,6 +1,6 @@
 {
  "count": 583,
- "fetched_at": "2026-12-05 07:49 JST",
+ "fetched_at": "2026-12-13 13:01 JST",
  "items": {
   "best-selected": {
    "available": false,
@@ -563,7 +563,7 @@
    "title": "Scindapsus Acyntia - Best Selected"
   },
   "scindapsus-excotica-aurea-best-selected": {
-   "available": true,
+   "available": false,
    "published": "2026-12-02",
    "title": "Scindapsus Excotica aurea - Best Selected"
   },
@@ -1568,7 +1568,7 @@
    "title": "Scindapsus Pictus Dark Aurea Variegated"
   },
   "scindapsus-pictus-exotica-arjuna": {
-   "available": true,
+   "available": false,
    "published": "2024-12-10",
    "title": "Scindapsus Pictus Exotica Arjuna"
   },
