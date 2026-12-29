@@ -20,7 +20,12 @@ def get(url, retries=3):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read().decode('utf-8', 'replace')
+                t = r.read().decode('utf-8', 'replace')
+            # サイト停止ページ（HTTP 200 で返る）は取得失敗として扱う
+            if re.search(r'Website Suspended|Account Suspended|temporarily suspended', t[:5000], re.I):
+                print(f'!! 取得失敗: {url} (サイト停止中の表示)')
+                return None
+            return t
         except Exception as e:
             last = e; time.sleep(5 * (i + 1))
     print(f'!! 取得失敗: {url} ({last})')
@@ -113,7 +118,11 @@ def main():
             prev = json.load(open(path)).get('items', {})
         cur = fn()
         if cur is None:
-            report.append(f'## {name}: 取得失敗（サイト不達またはレート制限。スナップショットは前回のまま）')
+            report.append(f'## {name}: 取得失敗（サイト不達・停止中またはレート制限。スナップショットは前回のまま）')
+            report.append('')
+            continue
+        if not cur and prev:
+            report.append(f'## {name}: 取得失敗（0件しか取れず。前回{len(prev)}件のため停止・仕様変更の疑い。スナップショットは前回のまま）')
             report.append('')
             continue
         added = sorted(set(cur) - set(prev))
