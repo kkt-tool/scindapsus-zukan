@@ -1,6 +1,6 @@
 {
- "count": 583,
- "fetched_at": "2026-12-13 13:01 JST",
+ "count": 571,
+ "fetched_at": "2026-12-29 21:06 JST",
  "items": {
   "best-selected": {
    "available": false,
@@ -545,7 +545,7 @@
   "scindapsus-emerald-mist": {
    "available": true,
    "published": "2025-08-07",
-   "title": "Scindapsus emerald mist"
+   "title": "Scindapsus Emerald Mist"
   },
   "scindapsus-emerald-mist-best-selected": {
    "available": false,
@@ -847,11 +847,6 @@
    "published": "2024-12-10",
    "title": "Scindapsus Exotica Variegated ( Blue Grey )"
   },
-  "scindapsus-exsotika-golden-mint": {
-   "available": true,
-   "published": "2024-12-26",
-   "title": "Scindapsus Exsotika Golden Mint"
-  },
   "scindapsus-fantasy-best-selected": {
    "available": false,
    "published": "2025-12-17",
@@ -951,6 +946,11 @@
    "available": true,
    "published": "2025-03-21",
    "title": "Scindapsus Golden Crown"
+  },
+  "scindapsus-golden-dust": {
+   "available": true,
+   "published": "2026-12-29",
+   "title": "Scindapsus golden dust"
   },
   "scindapsus-golden-mint": {
    "available": true,
@@ -1061,11 +1061,6 @@
    "available": true,
    "published": "2024-12-10",
    "title": "Scindapsus Jade Satin Aurea"
-  },
-  "scindapsus-jade-satin-mint-marble": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Jade Satin Mint Marble"
   },
   "scindapsus-jigsaw-dark-form-polkadot": {
    "available": true,
@@ -1577,11 +1572,6 @@
    "published": "2024-12-10",
    "title": "Scindapsus Pictus Green Tombak"
   },
-  "scindapsus-pictus-silver-splash-aurea": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Pictus Silver Splash Aurea"
-  },
   "scindapsus-porakenesis-albo": {
    "available": true,
    "published": "2024-12-10",
@@ -1992,11 +1982,6 @@
    "published": "2024-12-10",
    "title": "Scindapsus Silver Cloud"
   },
-  "scindapsus-silver-cloud-white-variegated": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Silver Cloud White Variegated"
-  },
   "scindapsus-silver-dark-form": {
    "available": true,
    "published": "2024-12-27",
@@ -2027,11 +2012,6 @@
    "published": "2025-08-17",
    "title": "Scindapsus Silver Drift"
   },
-  "scindapsus-silver-drift-1": {
-   "available": false,
-   "published": "2025-11-03",
-   "title": "Scindapsus Silver drift"
-  },
   "scindapsus-silver-haze": {
    "available": true,
    "published": "2026-11-03",
@@ -2051,11 +2031,6 @@
    "available": false,
    "published": "2025-09-03",
    "title": "Scindapsus Silver Knight Aurea Mint - Best Selected"
-  },
-  "scindapsus-silver-knight-golden-mint": {
-   "available": true,
-   "published": "2025-01-16",
-   "title": "Scindapsus Silver Knight Golden Mint"
   },
   "scindapsus-silver-knight-green-mint-best-selected": {
    "available": false,
@@ -2137,16 +2112,6 @@
    "published": "2024-12-10",
    "title": "Scindapsus Silver Princess"
   },
-  "scindapsus-silver-satin-aurea": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Silver Satin Aurea"
-  },
-  "scindapsus-silver-splash-neon": {
-   "available": true,
-   "published": "2025-06-25",
-   "title": "Scindapsus Silver Splash Neon"
-  },
   "scindapsus-silver-splash-neon-best-selected": {
    "available": false,
    "published": "2025-06-16",
@@ -2191,11 +2156,6 @@
    "available": true,
    "published": "2026-12-02",
    "title": "Scindapsus Silver tato var - Best Selected"
-  },
-  "scindapsus-silver-tiger": {
-   "available": true,
-   "published": "2025-07-23",
-   "title": "Scindapsus Silver Tiger"
   },
   "scindapsus-silver-turtle": {
    "available": true,
@@ -2246,11 +2206,6 @@
    "available": false,
    "published": "2026-11-03",
    "title": "Scindapsus Simbara - Best Selected"
-  },
-  "scindapsus-singkawang-dark-polkadot-albos": {
-   "available": true,
-   "published": "2025-03-21",
-   "title": "Scindapsus Singkawang Dark Polkadot Albos"
   },
   "scindapsus-snake-scale-stabillo": {
    "available": true,
@@ -2321,11 +2276,6 @@
    "available": false,
    "published": "2025-02-13",
    "title": "Scindapsus Snow Flex Mutation - Best Selected"
-  },
-  "scindapsus-snowdust-best-selected": {
-   "available": false,
-   "published": "2025-08-19",
-   "title": "Scindapsus Snowdust - Best Selected"
   },
   "scindapsus-snowflake-mutation-best-selected": {
    "available": false,
@@ -2466,11 +2416,6 @@
    "available": false,
    "published": "2026-09-17",
    "title": "Scindapsus Treubi galaxi - Best Selected"
-  },
-  "scindapsus-treubi-galaxy-medium-size": {
-   "available": true,
-   "published": "2024-12-10",
-   "title": "Scindapsus Treubi Galaxy Medium Size"
   },
   "scindapsus-treubi-gog-lemon-best-selected": {
    "available": false,
@@ -2711,11 +2656,6 @@
    "available": false,
    "published": "2026-06-20",
    "title": "Scindapsus Trubi Albo Round - Best Selected"
-  },
-  "scindapsus-trubi-gold": {
-   "available": true,
-   "published": "2024-12-26",
-   "title": "Scindapsus Trubi Gold"
   },
   "scindapsus-trubi-lemon": {
    "available": true,

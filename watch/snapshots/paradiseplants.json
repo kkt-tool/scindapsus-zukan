@@ -1,6 +1,6 @@
 {
- "count": 242,
- "fetched_at": "2026-12-13 13:01 JST",
+ "count": 234,
+ "fetched_at": "2026-12-29 21:06 JST",
  "items": {
   "scindapsus-amber": {
    "title": "scindapsus amber"
@@ -38,23 +38,8 @@
   "scindapsus-black-dragon": {
    "title": "scindapsus black dragon"
   },
-  "scindapsus-black-dragon-1": {
-   "title": "scindapsus black dragon 1"
-  },
-  "scindapsus-black-dragon-2": {
-   "title": "scindapsus black dragon 2"
-  },
   "scindapsus-black-dragon-3": {
    "title": "scindapsus black dragon 3"
-  },
-  "scindapsus-black-dragon-albo": {
-   "title": "scindapsus black dragon albo"
-  },
-  "scindapsus-black-dragon-lemon": {
-   "title": "scindapsus black dragon lemon"
-  },
-  "scindapsus-black-dragon-mint": {
-   "title": "scindapsus black dragon mint"
   },
   "scindapsus-black-fantasy": {
    "title": "scindapsus black fantasy"
@@ -85,9 +70,6 @@
   },
   "scindapsus-blue-albo-salaka": {
    "title": "scindapsus blue albo salaka"
-  },
-  "scindapsus-blue-exotica": {
-   "title": "scindapsus blue exotica"
   },
   "scindapsus-blue-exotica-marble": {
    "title": "scindapsus blue exotica marble"
@@ -163,9 +145,6 @@
   },
   "scindapsus-dark-splash-var": {
    "title": "scindapsus dark splash var"
-  },
-  "scindapsus-dragon-splash": {
-   "title": "scindapsus dragon splash"
   },
   "scindapsus-eclipse": {
    "title": "scindapsus eclipse"
@@ -508,9 +487,6 @@
   },
   "scindapsus-pictus-white-crocodile": {
    "title": "scindapsus pictus white crocodile"
-  },
-  "scindapsus-polka-dot": {
-   "title": "scindapsus polka dot"
   },
   "scindapsus-python": {
    "title": "scindapsus python"
